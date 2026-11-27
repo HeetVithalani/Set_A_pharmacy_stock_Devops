@@ -1,0 +1,12 @@
+services:
+  pharmacy-stock-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pharmacy-stock-api:local
+    container_name: pharmacy-stock-api
+    env_file:
+      - ./generated/service.env
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped

@@ -1,0 +1,12 @@
+.git
+.github
+evidence
+infra
+k8s
+logs
+scripts
+tests
+__pycache__
+*.pyc
+.env
+generated/service.env
