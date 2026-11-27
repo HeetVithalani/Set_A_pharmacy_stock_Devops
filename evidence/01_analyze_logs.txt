@@ -1,0 +1,8 @@
+Log file       : logs/access.log
+Total requests : 24
+HTTP 4xx       : 4
+HTTP 5xx       : 2
+Top 3 routes   :
+      8 /healthz
+      6 /api/stock?sku=MED-101
+      5 /readyz
